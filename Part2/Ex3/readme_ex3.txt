@@ -1,0 +1,1 @@
+This C++ program schedules interdependent tasks on multiple CPU cores to minimize energy consumption. It reads workloads, deadlines, dependencies, and core specs from input.txt. Although it uses topological sorting and a custom min-heap to handle both acyclic and cyclic dependencies, the current implementation may not always produce correct results.

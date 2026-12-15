@@ -1,0 +1,1 @@
+This C++ program generates De Bruijn sequences using a directed graph. Nodes represent k-digit strings, and edges simulate transitions. A depth-first search (DFS) is applied to cover all edges exactly once. The result is a minimal-length sequence containing every possible substring of length n.

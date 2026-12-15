@@ -1,0 +1,1 @@
+This program uses a Binary Search Tree (BST) to solve a dragon placement problem. It determines the minimum number of “dragons” (guards) needed so every node is covered, either directly or by a child. It implements a recursive depth-first search strategy in C++ without STL containers, ensuring full node coverage.
